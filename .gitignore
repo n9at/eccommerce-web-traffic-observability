@@ -1,2 +1,4 @@
 \venv
 access.log
+__pycache__
+ecommerce_traffic.db
